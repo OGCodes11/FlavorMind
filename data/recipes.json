@@ -1,0 +1,194 @@
+[
+  {
+    "name": "Spicy Chicken Ramen",
+    "tags": ["spicy", "comforting", "savory", "warm"],
+    "ingredients": ["chicken", "noodles", "broth", "chili oil"],
+    "description": "A warming noodle bowl with heat and deep savory flavor."
+  },
+  {
+    "name": "Creamy Tomato Pasta",
+    "tags": ["comforting", "creamy", "savory", "quick"],
+    "ingredients": ["pasta", "tomato", "cream", "garlic"],
+    "description": "Silky tomato sauce pasta for weeknight comfort."
+  },
+  {
+    "name": "Vegetable Green Curry",
+    "tags": ["spicy", "aromatic", "comforting", "coconut"],
+    "ingredients": ["coconut milk", "curry paste", "vegetables", "basil"],
+    "description": "Fragrant curry with vegetables and creamy coconut broth."
+  },
+  {
+    "name": "Crispy Fish Tacos",
+    "tags": ["fresh", "spicy", "zesty", "crunchy"],
+    "ingredients": ["fish", "tortillas", "cabbage", "lime"],
+    "description": "Crunchy tacos with bright and spicy toppings."
+  },
+  {
+    "name": "Mushroom Risotto",
+    "tags": ["comforting", "earthy", "creamy", "savory"],
+    "ingredients": ["arborio rice", "mushrooms", "broth", "parmesan"],
+    "description": "Rich and creamy risotto with deep umami notes."
+  },
+  {
+    "name": "Lemon Herb Salmon",
+    "tags": ["fresh", "light", "savory", "healthy"],
+    "ingredients": ["salmon", "lemon", "herbs", "olive oil"],
+    "description": "Bright citrus salmon dish with clean flavors."
+  },
+  {
+    "name": "Chocolate Banana Oat Bowl",
+    "tags": ["sweet", "comforting", "quick", "healthy"],
+    "ingredients": ["oats", "banana", "cocoa", "milk"],
+    "description": "Warm oats with chocolate and banana for a cozy breakfast."
+  },
+  {
+    "name": "Garlic Fried Rice",
+    "tags": ["savory", "quick", "umami", "comforting"],
+    "ingredients": ["rice", "garlic", "egg", "soy sauce"],
+    "description": "Fast, aromatic fried rice with strong garlic notes."
+  },
+  {
+    "name": "Smoky Black Bean Chili",
+    "tags": ["spicy", "smoky", "hearty", "comforting"],
+    "ingredients": ["black beans", "tomato", "onion", "smoked paprika"],
+    "description": "Protein-rich chili with deep smoky heat and bold bean flavor."
+  },
+  {
+    "name": "Mediterranean Chickpea Bowl",
+    "tags": ["fresh", "zesty", "healthy", "light"],
+    "ingredients": ["chickpeas", "cucumber", "tomato", "lemon"],
+    "description": "Bright grain bowl with crisp vegetables and citrus dressing."
+  },
+  {
+    "name": "Paneer Tikka Masala",
+    "tags": ["spicy", "creamy", "aromatic", "savory"],
+    "ingredients": ["paneer", "tomato", "cream", "garam masala"],
+    "description": "Grilled paneer in a rich, spiced tomato cream sauce."
+  },
+  {
+    "name": "Teriyaki Tofu Stir-Fry",
+    "tags": ["sweet", "savory", "quick", "umami"],
+    "ingredients": ["tofu", "soy sauce", "ginger", "broccoli"],
+    "description": "Fast skillet stir-fry with glossy teriyaki flavor."
+  },
+  {
+    "name": "Shakshuka",
+    "tags": ["savory", "spicy", "warm", "hearty"],
+    "ingredients": ["eggs", "tomato", "pepper", "cumin"],
+    "description": "Poached eggs in a spicy tomato and pepper skillet."
+  },
+  {
+    "name": "Pesto Zucchini Noodles",
+    "tags": ["fresh", "light", "herby", "quick"],
+    "ingredients": ["zucchini", "basil", "garlic", "parmesan"],
+    "description": "Low-carb noodles tossed in fragrant green pesto."
+  },
+  {
+    "name": "Kimchi Udon",
+    "tags": ["spicy", "tangy", "umami", "comforting"],
+    "ingredients": ["udon", "kimchi", "sesame oil", "scallions"],
+    "description": "Chewy noodles with spicy fermented kimchi depth."
+  },
+  {
+    "name": "Coconut Lentil Soup",
+    "tags": ["comforting", "creamy", "healthy", "warm"],
+    "ingredients": ["lentils", "coconut milk", "carrot", "ginger"],
+    "description": "Creamy lentil soup with warming spices and coconut richness."
+  },
+  {
+    "name": "BBQ Pulled Mushroom Sandwich",
+    "tags": ["smoky", "savory", "hearty", "sweet"],
+    "ingredients": ["mushrooms", "bbq sauce", "buns", "slaw"],
+    "description": "Shredded mushrooms mimic pulled meat with sticky barbecue glaze."
+  },
+  {
+    "name": "Greek Lemon Potato Traybake",
+    "tags": ["zesty", "savory", "crispy", "comforting"],
+    "ingredients": ["potatoes", "lemon", "oregano", "garlic"],
+    "description": "Roasted potatoes with bright lemon and herb crust."
+  },
+  {
+    "name": "Miso Glazed Eggplant",
+    "tags": ["umami", "sweet", "savory", "silky"],
+    "ingredients": ["eggplant", "miso", "soy sauce", "mirin"],
+    "description": "Broiled eggplant with rich miso caramelized topping."
+  },
+  {
+    "name": "Harissa Roasted Cauliflower",
+    "tags": ["spicy", "smoky", "crispy", "healthy"],
+    "ingredients": ["cauliflower", "harissa", "olive oil", "lemon"],
+    "description": "Crisped cauliflower florets with spicy North African heat."
+  },
+  {
+    "name": "Chicken Shawarma Wrap",
+    "tags": ["savory", "spiced", "fresh", "hearty"],
+    "ingredients": ["chicken", "yogurt", "cumin", "pita"],
+    "description": "Warm wrap packed with aromatic marinated chicken."
+  },
+  {
+    "name": "Spicy Peanut Noodles",
+    "tags": ["spicy", "creamy", "nutty", "quick"],
+    "ingredients": ["noodles", "peanut butter", "soy sauce", "chili flakes"],
+    "description": "Creamy, fiery noodles with balanced sweet-salty heat."
+  },
+  {
+    "name": "Mango Coconut Chia Pudding",
+    "tags": ["sweet", "fresh", "light", "healthy"],
+    "ingredients": ["chia seeds", "coconut milk", "mango", "honey"],
+    "description": "Cool tropical pudding with fruity brightness."
+  },
+  {
+    "name": "Beef Bulgogi Rice Bowl",
+    "tags": ["savory", "sweet", "umami", "hearty"],
+    "ingredients": ["beef", "soy sauce", "garlic", "rice"],
+    "description": "Tender marinated beef over rice with caramelized edges."
+  },
+  {
+    "name": "Roasted Red Pepper Soup",
+    "tags": ["smoky", "creamy", "comforting", "warm"],
+    "ingredients": ["red peppers", "tomato", "garlic", "cream"],
+    "description": "Silky soup with roasted pepper sweetness and smoke."
+  },
+  {
+    "name": "Falafel Pita",
+    "tags": ["crispy", "savory", "fresh", "herby"],
+    "ingredients": ["chickpeas", "parsley", "garlic", "pita"],
+    "description": "Crisp herb-packed falafel tucked into warm pita bread."
+  },
+  {
+    "name": "Apple Cinnamon Overnight Oats",
+    "tags": ["sweet", "comforting", "healthy", "quick"],
+    "ingredients": ["oats", "apple", "cinnamon", "milk"],
+    "description": "No-cook oats with soft apple and cozy spice."
+  },
+  {
+    "name": "Thai Basil Chicken",
+    "tags": ["spicy", "savory", "aromatic", "quick"],
+    "ingredients": ["chicken", "basil", "garlic", "chili"],
+    "description": "Fast wok-style chicken with chili heat and fragrant basil."
+  },
+  {
+    "name": "Mushroom Miso Ramen",
+    "tags": ["umami", "warm", "comforting", "savory"],
+    "ingredients": ["mushrooms", "miso", "noodles", "broth"],
+    "description": "Deep umami noodle soup with earthy mushrooms and miso."
+  },
+  {
+    "name": "Caprese Grilled Cheese",
+    "tags": ["comforting", "cheesy", "savory", "quick"],
+    "ingredients": ["bread", "mozzarella", "tomato", "basil"],
+    "description": "Toasty sandwich with melty cheese and fresh tomato basil."
+  },
+  {
+    "name": "Quinoa Stuffed Peppers",
+    "tags": ["healthy", "savory", "hearty", "fresh"],
+    "ingredients": ["quinoa", "bell peppers", "black beans", "corn"],
+    "description": "Colorful peppers baked with protein-rich filling."
+  },
+  {
+    "name": "Crispy Honey Garlic Tofu",
+    "tags": ["crispy", "sweet", "savory", "umami"],
+    "ingredients": ["tofu", "garlic", "honey", "soy sauce"],
+    "description": "Golden tofu bites coated in sticky honey garlic glaze."
+  }
+]
